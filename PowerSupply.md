@@ -1,0 +1,1 @@
+**Power Supply** - The plug that delivers electrical power from the wall to your electronics. In high-fidelity audio, a robust and clean power supply is critical because cheap phone chargers can introduce electrical hums, buzzes, or system instability to your Raspberry Pi.

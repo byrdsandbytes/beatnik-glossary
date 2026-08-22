@@ -1,0 +1,1 @@
+**Stream** - A method of playing music continuously over the internet or your home network without needing to download the actual files first. Setting up streaming capabilities on your Raspberry Pi lets you listen to services like Spotify, internet radio, or music stored on a separate home server almost instantly.

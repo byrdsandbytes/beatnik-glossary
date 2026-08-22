@@ -1,0 +1,1 @@
+**MPD (Music Player Daemon)** - A lightweight, invisible software engine that runs in the background to handle the actual playing of your music files. For a Raspberry Pi audio player, it manages your playlists and audio output locally while you control it entirely from a separate app or web browser on your phone.

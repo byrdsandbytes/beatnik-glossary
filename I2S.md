@@ -1,0 +1,1 @@
+**I2S (Inter-IC Sound)** - A specialized communication path for sending audio data directly between computer chips. Your Raspberry Pi uses I2S to talk directly to your audio HAT, bypassing standard USB connections to deliver the cleanest and lowest-latency sound possible.

@@ -1,0 +1,1 @@
+**Snapcast** - A multi-room audio system that perfectly syncs music playback across multiple devices simultaneously. In a Raspberry Pi setup, it allows you to build a whole-house audio network where every room plays the exact same song without any annoying echo or delay.

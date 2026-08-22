@@ -1,0 +1,1 @@
+**HAT (Hardware Attached on Top)** - A custom expansion board designed to plug directly onto the connection pins on a Raspberry Pi. HiFiBerry DACs and amplifiers are a specific type of HAT, allowing you to easily upgrade the Pi's audio capabilities without any complex wiring or soldering.

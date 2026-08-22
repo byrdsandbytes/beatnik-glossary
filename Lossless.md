@@ -1,0 +1,1 @@
+**Lossless Audio (FLAC)** - A digital music format that compresses files without throwing away any of the original sound details, unlike standard MP3s. Playing lossless files through your Raspberry Pi ensures your high-end DAC has the best possible audio information to convert into sound.

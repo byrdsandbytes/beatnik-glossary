@@ -1,0 +1,1 @@
+**Soundcard** - An additional piece of hardware that manages the audio input and output for a computer. When building a Raspberry Pi audio player, you typically use a specialized soundcard HAT (like a HiFiBerry) to bypass the weak native audio and deliver excellent sound quality to your speakers.

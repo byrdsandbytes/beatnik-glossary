@@ -1,0 +1,1 @@
+**Passive Speakers** - Traditional speakers that require an external electrical boost to produce sound, unlike typical computer speakers that plug into the wall themselves. In a DIY setup, you pair these with an Amplifier HAT so they get the power needed to produce loud, clear music.

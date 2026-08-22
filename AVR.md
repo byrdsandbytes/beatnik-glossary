@@ -1,0 +1,1 @@
+**AVR (Audio/Video Receiver)** - A large central hub for home theater systems that takes in audio and video signals, amplifies them, and sends them to your speakers and TV. You can connect your Raspberry Pi's DAC directly into an AVR to easily play streaming music through your existing living room speaker system.

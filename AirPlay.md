@@ -1,0 +1,1 @@
+**AirPlay / Shairport** - Technologies that let you beam music wirelessly over your home WiFi network. Adding this to your Pi project allows anyone to easily stream audio directly from their phone or tablet to your high-quality speakers.

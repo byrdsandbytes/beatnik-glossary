@@ -1,0 +1,1 @@
+**DAC (Digital-to-Analog Converter)** - A device that acts like a translator, turning the digital 1s and 0s from your computer into analog electrical waves that human ears can hear. The built-in audio on a Raspberry Pi is notoriously low quality, so adding a DAC HAT gives you crisp, high-fidelity sound for your stereo system.

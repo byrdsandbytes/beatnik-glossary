@@ -1,0 +1,1 @@
+**Raspberry Pi** - A small, affordable, credit-card-sized computer that serves as the brain of your DIY audio player. It connects to your network, runs the music software, and perfectly streams digital audio data to your connected audio HAT.

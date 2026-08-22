@@ -1,0 +1,1 @@
+**Mopidy** - A flexible music server software that runs in the background of your Raspberry Pi. It acts as the software engine for your audio project, pulling music from your local hard drive or streaming services (like Spotify) so you can control playback from your phone or web browser.

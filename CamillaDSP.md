@@ -1,0 +1,1 @@
+**CamillaDSP** - A powerful piece of software that acts as a highly customizable digital equalizer and effects processor for your audio. In a Raspberry Pi project, it allows you to fine-tune the sound precisely for your specific room acoustics or carefully split frequencies between different speakers.
