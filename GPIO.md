@@ -1,0 +1,1 @@
+**GPIO (General Purpose Input/Output)** - The double row of small metal pins along the edge of your Raspberry Pi. These pins act as a universal connector allowing the Pi to physically communicate with, send audio data to, and even receive power from your audio HAT without any messy wiring.

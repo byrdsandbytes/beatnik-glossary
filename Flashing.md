@@ -1,0 +1,1 @@
+**Flashing (an OS)** - The process of copying a complete operating system onto a storage drive, like a microSD card, so a computer knows how to boot up. This is the very first step of building your project, where you use a program like Raspberry Pi Imager to put the software "brain" onto the memory card that powers your Pi.

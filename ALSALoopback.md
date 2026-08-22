@@ -1,0 +1,1 @@
+**ALSA Loopback** - A virtual, invisible audio cable inside your Raspberry Pi's software. It takes the audio output from one program and seamlessly redirects it as an input into another program, which is essential if you want to run your music through equalizer software before sending it to your speakers.

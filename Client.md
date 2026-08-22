@@ -1,0 +1,1 @@
+**Client** - A device that connects to a central server to receive information or stream media. In this multi-room audio project, a "Client" is an additional Raspberry Pi (like a smaller Pi Zero) located in another room that simply listens to the Server and plays the synchronized music it receives.

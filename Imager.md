@@ -1,0 +1,1 @@
+**Raspberry Pi Imager** - A free, official tool that makes copying an operating system onto a memory card as easy as installing a regular app on your computer. Before you can build your audio project, you will use the Imager to write the required software "brain" onto a microSD card so your Pi can boot up.

@@ -1,0 +1,1 @@
+**Shairport-Sync** - A lightweight piece of software that turns your Raspberry Pi into an Apple AirPlay receiver. By running Shairport-Sync, your Pi will show up as a standard audio destination on your iPhone, iPad, or Mac. This makes it incredibly easy to wirelessly cast whatever you are listening to straight to your Pi's speakers.

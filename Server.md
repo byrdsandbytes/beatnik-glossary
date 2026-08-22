@@ -1,0 +1,1 @@
+**Server** - A central computer that manages, receives, or distributes data to other devices on a network. In a Beatnik Pi setup, the "Server" is your main Raspberry Pi that acts as the brain—it catches the music you cast from your phone and perfectly broadcasts it out to all the other speakers (clients) in your house.

@@ -1,0 +1,1 @@
+**Local Network** - The private, closed network created by your home internet router that allows all your devices (phones, laptops, and smart TVs) to talk to each other. For this audio project to work seamlessly, both your phone and all your Raspberry Pi servers and clients must be connected to the same local Wi-Fi network.

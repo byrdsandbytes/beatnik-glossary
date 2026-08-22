@@ -1,0 +1,1 @@
+**img / iso (Disk Image)** - A single computer file that contains an exact, fully pre-configured copy of a complete operating system. When installing your Pi audio project, you download an `.img` or `.iso` file and use the Raspberry Pi Imager to unpack and burn it onto your SD card, saving you from doing complex manual setups.

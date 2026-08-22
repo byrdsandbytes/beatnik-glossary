@@ -1,0 +1,1 @@
+**ALSA** - The core software framework that handles audio on the Raspberry Pi and other Linux computers. You can think of it as the behind-the-scenes engine that translates the digital music from your software into a format your soundcard or DAC can play. It's what allows applications like Snapcast to communicate directly with your audio hardware.

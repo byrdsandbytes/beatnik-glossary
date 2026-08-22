@@ -1,0 +1,1 @@
+**Librespot (Spotify Connect)** - An open-source application that allows your Raspberry Pi to act as a native Spotify Connect device. Instead of simply sending audio from your phone over Bluetooth, Librespot streams the music directly from Spotify's servers in high quality. You then use the official Spotify app on your phone or computer purely as a remote control.
